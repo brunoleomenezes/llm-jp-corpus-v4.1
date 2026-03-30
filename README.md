@@ -5,7 +5,7 @@ This repository contains LLM-jp Corpus v4.1, used as part of the corpus mixture 
 ## Directory Structure
 
 ```
-. (Total token # : 19.5T)
+. (Total token # : 18T)
 ├── en (18T)
 │   ├── en_fineweb-rescored (67B)
 │   ├── en_megamath-web-pro-max-oss (18T) *As of March 31, only data with a score of 1 or higher used for training are released.
