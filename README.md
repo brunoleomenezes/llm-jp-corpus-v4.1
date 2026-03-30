@@ -23,12 +23,15 @@ Each jsonl file consists of a `text` key with the text content and additional ke
   - en_fineweb-rescored
     - Texts from the FineWeb dataset.
     - Each text is assigned an educational score following [the FineWeb-Edu methodology](https://arxiv.org/abs/2406.17557). We used the [Qwen3-32B](https://huggingface.co/Qwen/Qwen3-32B) model for labeling.
+    - License: [ODC-BY](https://creativecommons.org/licenses/by/4.0/) (Users must also comply with [Common Crawl terms of use](https://commoncrawl.org/terms-of-use).)
   - en_megamath-web-pro-max-oss
     - A mathematics-domain text corpus, constructed by following [the MegaMath-Web-Pro-Max dataset](https://huggingface.co/datasets/OctoThinker/MegaMath-Web-Pro-Max).
     - We used the [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) model for labeling and paraphrasing texts.
+    - License: [ODC-BY](https://creativecommons.org/licenses/by/4.0/) (Users must also comply with [Common Crawl terms of use](https://commoncrawl.org/terms-of-use).)
 - code
   - code_stack-v2
     - Code derived from the Stack v2 dataset.
+    - License: Each repository follows its own license
 
 Copyright for each document in this dataset belongs, in principle, to the original author of the document.
 This dataset is intended for use in pretraining large language models, and is distributed from a server located in Japan to comply with Japanese copyright law.
