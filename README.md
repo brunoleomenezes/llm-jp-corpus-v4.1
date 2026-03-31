@@ -1,40 +1,38 @@
 # LLM-jp Corpus v4.1
 
-This repository contains LLM-jp Corpus v4.1, used as part of the corpus mixture for the Phase 2 pretraining of the LLM-jp-4 model series.
+This repository contains LLM-jp Corpus v4.1, used as part of the corpus mixture for the pretraining of the LLM-jp-4 model series.
 
 ## Directory Structure
 
 ```
-. (Total token # : 18T)
+.
 ├── en (18T)
 │   ├── en_fineweb-rescored (67B)
-│   ├── en_megamath-web-pro-max-oss (18T) *As of March 31, only data with a score of 1 or higher used for training are released.
+│   ├── en_megamath-web-pro-max-oss (18T) *As of March 31, only data used for pre-training with a score of 1 or higher is released.
 ├── code (720B)
 │   ├── code_stack-v2 (720B)
 ```
 
 ( ) : Number of tokens counted with llm-jp-tokenizer v4
 
-Each jsonl file consists of a `text` key with the text content and additional keys that contain information such as document IDs and a URLs.
+Each jsonl file consists of a `text` key with the text content and additional keys that contain information such as document IDs and URLs.
 
 ## Details and License of Each Sub-corpus
 
 - en
   - en_fineweb-rescored
-    - Texts from the FineWeb dataset.
-    - Each text is assigned an educational score following [the FineWeb-Edu methodology](https://arxiv.org/abs/2406.17557). We used the [Qwen3-32B](https://huggingface.co/Qwen/Qwen3-32B) model for labeling.
+    - Texts sourced from [the FineWeb dataset](https://huggingface.co/datasets/HuggingFaceFW/fineweb). Each text is assigned an educational score following [the FineWeb-Edu methodology](https://arxiv.org/abs/2406.17557). We used [Qwen3-32B](https://huggingface.co/Qwen/Qwen3-32B) (Apache 2.0 license) to annotate a small subset of the data, then trained a lightweight model to annotate the full corpus.
     - License: [ODC-BY](https://creativecommons.org/licenses/by/4.0/) (Users must also comply with [Common Crawl terms of use](https://commoncrawl.org/terms-of-use).)
   - en_megamath-web-pro-max-oss
-    - A mathematics-domain text corpus, constructed by following [the MegaMath-Web-Pro-Max dataset](https://huggingface.co/datasets/OctoThinker/MegaMath-Web-Pro-Max).
-    - We used the [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) model for labeling and paraphrasing texts.
+    - A mathematics-domain text corpus constructed by following [the MegaMath-Web-Pro-Max dataset](https://huggingface.co/datasets/OctoThinker/MegaMath-Web-Pro-Max). We used [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) (Apache 2.0 license) to annotate a subset of texts with mathematical relatedness scores, then trained a lightweight model to annotate the full corpus. We used gpt-oss-120b again to paraphrase the filtered texts.
     - License: [ODC-BY](https://creativecommons.org/licenses/by/4.0/) (Users must also comply with [Common Crawl terms of use](https://commoncrawl.org/terms-of-use).)
 - code
   - code_stack-v2
-    - Code derived from the Stack v2 dataset.
+    - Code sourced from [the Stack v2 dataset](https://huggingface.co/datasets/bigcode/the-stack-v2).
     - License: Each repository follows its own license
 
-Copyright for each document in this dataset belongs, in principle, to the original author of the document.
-This dataset is intended for use in pretraining large language models, and is distributed from a server located in Japan to comply with Japanese copyright law.
+Copyright for each document in this corpus belongs, in principle, to the original author of the document.
+This corpus is intended for use in pretraining large language models, and is distributed from a server located in Japan to comply with Japanese copyright law.
 Usage, including redistribution, is permitted within the scope of each license, but please note that Japanese copyright law may not apply if redistributed from servers outside Japan.
 
 ## Change log
