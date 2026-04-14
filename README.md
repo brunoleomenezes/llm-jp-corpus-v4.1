@@ -7,7 +7,7 @@ This repository contains LLM-jp Corpus v4.1, used as part of the corpus mixture 
 ```
 .
 ├── en (18T)
-│   ├── en_fineweb-rescored (18T) *As of March 31, only data used for pre-training with a score of 1 or higher is released.
+│   ├── en_fineweb-rescored (18T)
 │   ├── en_megamath-web-pro-max-oss (67B)
 └── code (720B)
     └── code_stack-v2 (720B)
@@ -37,6 +37,7 @@ Usage, including redistribution, is permitted within the scope of each license, 
 
 ## Change log
 
+* [2026/04/14] Uploaded the remaining portion of the `en_fineweb-rescored` sub-corpus
 * [2026/03/31] Initial release
 
 ## Contact
