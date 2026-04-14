@@ -37,8 +37,8 @@ Usage, including redistribution, is permitted within the scope of each license, 
 
 ## Change log
 
-* [2026/04/14] Uploaded the remaining portion of the `en_fineweb-rescored` sub-corpus
-* [2026/03/31] Initial release
+* [2026/04/14] The remaining portion of the `en_fineweb-rescored` sub-corpus was uploaded.
+* [2026/03/31] Initial release; this release did not yet include the lower-scored portion of the `en_fineweb-rescored` sub-corpus.
 
 ## Contact
 
